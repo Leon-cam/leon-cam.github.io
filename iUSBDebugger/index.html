@@ -3,8 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>iUSBDebugger</title>
-  <meta name="description" content="Hardware-focused macOS utility for inspecting USB, USB-C, USB Power Delivery, Apple mobile device connectivity, and Thunderbolt / USB4 topology.">
+    <title>iUSBDebugger — USB-C, E-Marker, USB PD &amp; Link Check Diagnostics for macOS</title>
+  <meta name="description" content="Find out why a USB 3 device runs at USB 2 speed, and inspect USB-C E-Marker cables, USB Power Delivery and Thunderbolt / USB4 topology on macOS. Read-only and local.">
+  <link rel="canonical" href="https://leon-cam.github.io/iUSBDebugger/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="iUSBDebugger">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="iUSBDebugger — USB-C, E-Marker, USB PD &amp; Link Check Diagnostics for macOS">
+  <meta property="og:description" content="Find out why a USB 3 device runs at USB 2 speed, and inspect USB-C E-Marker cables, USB Power Delivery and Thunderbolt / USB4 topology on macOS. Read-only and local.">
+  <meta property="og:url" content="https://leon-cam.github.io/iUSBDebugger/">
+  <meta property="og:image" content="https://i.ytimg.com/vi/eq8mfkUXLEM/hqdefault.jpg">
+  <meta property="og:image:alt" content="USB 3 Device Stuck at USB 2? Inspect E-Marker, USB PD &amp; IOKit on macOS | iUSBDebugger #shorts">
+  <meta property="og:video" content="https://www.youtube.com/embed/eq8mfkUXLEM">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="iUSBDebugger — USB-C, E-Marker, USB PD &amp; Link Check Diagnostics for macOS">
+  <meta name="twitter:description" content="Find out why a USB 3 device runs at USB 2 speed, and inspect USB-C E-Marker cables, USB Power Delivery and Thunderbolt / USB4 topology on macOS. Read-only and local.">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/eq8mfkUXLEM/hqdefault.jpg">
   <style>
     :root {
       --bg: #f4efe7;
@@ -232,13 +247,176 @@
         padding: 28px;
       }
     }
+    /* SEO upgrade: video + FAQ (added 2026-12-26) */
+    .video-section { margin-top: 40px; }
+    .video-blurb { margin-top: 0; }
+    .video-frame { position: relative; width: 100%; max-width: 315px; aspect-ratio: 9 / 16; margin: 18px auto 8px; border-radius: 18px; overflow: hidden; background: #000; box-shadow: 0 12px 32px rgba(0,0,0,.18); }
+    .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+    .video-link { text-align: center; font-size: .95rem; }
+    .faq { margin-top: 40px; }
+    .faq-item { border: 1px solid var(--faq-line, rgba(127,127,127,.28)); border-radius: 14px; padding: 4px 18px; margin: 10px 0; }
+    .faq-item summary { cursor: pointer; padding: 10px 0; list-style-position: outside; }
+    .faq-item summary h3 { display: inline; font-size: 1.05rem; margin: 0; font-weight: 600; }
+    .faq-item p { margin: 4px 0 14px; }
+    .cta-store { display: inline-block; font-weight: 700; padding: 12px 22px; border-radius: 999px; text-decoration: none; }
+    .video-layout { display: grid; grid-template-columns: 1fr 340px; gap: 28px; align-items: center; }
+    .video-layout .video-frame { margin: 0 auto; }
+    .video-layout h2 { margin-top: 0; }
+    .btn-store { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .faq-item { background: rgba(255, 255, 255, 0.58); }
+    .faq-item p { color: var(--muted); line-height: 1.7; }
+    @media (max-width: 860px) { .video-layout { grid-template-columns: 1fr; } }
   </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://leon-cam.github.io/iUSBDebugger/#webpage",
+      "url": "https://leon-cam.github.io/iUSBDebugger/",
+      "name": "iUSBDebugger — USB-C, E-Marker, USB PD & Link Check Diagnostics for macOS",
+      "description": "Find out why a USB 3 device runs at USB 2 speed, and inspect USB-C E-Marker cables, USB Power Delivery and Thunderbolt / USB4 topology on macOS. Read-only and local.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://leon-cam.github.io/iUSBDebugger/#app"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://leon-cam.github.io/iUSBDebugger/#app",
+      "name": "iUSBDebugger",
+      "description": "Find out why a USB 3 device runs at USB 2 speed, and inspect USB-C E-Marker cables, USB Power Delivery and Thunderbolt / USB4 topology on macOS. Read-only and local.",
+      "operatingSystem": "macOS 14.0 or later",
+      "applicationCategory": "DeveloperApplication",
+      "url": "https://leon-cam.github.io/iUSBDebugger/",
+      "installUrl": "https://apps.apple.com/app/iusbdebugger/id6761826420",
+      "downloadUrl": "https://apps.apple.com/app/iusbdebugger/id6761826420",
+      "softwareVersion": "2.3.0",
+      "inLanguage": [
+        "en",
+        "zh-Hans"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Liang Cheng"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "price": "7.99",
+          "priceCurrency": "GBP",
+          "url": "https://apps.apple.com/gb/app/iusbdebugger/id6761826420?mt=12",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "price": "7.99",
+          "priceCurrency": "USD",
+          "url": "https://apps.apple.com/us/app/iusbdebugger/id6761826420?mt=12",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "subjectOf": {
+        "@id": "https://leon-cam.github.io/iUSBDebugger/#video"
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://leon-cam.github.io/iUSBDebugger/#video",
+      "name": "USB 3 Device Stuck at USB 2? Inspect E-Marker, USB PD & IOKit on macOS | iUSBDebugger #shorts",
+      "description": "iUSBDebugger inspects USB link speed, USB-C E-Marker cable identity, USB Power Delivery and the native macOS IOKit registry, read-only.",
+      "thumbnailUrl": [
+        "https://i.ytimg.com/vi/eq8mfkUXLEM/hqdefault.jpg"
+      ],
+      "uploadDate": "2026-12-26",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/eq8mfkUXLEM",
+      "contentUrl": "https://www.youtube.com/shorts/eq8mfkUXLEM",
+      "url": "https://youtube.com/shorts/eq8mfkUXLEM",
+      "inLanguage": "en",
+      "isFamilyFriendly": true
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://leon-cam.github.io/iUSBDebugger/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why is my USB 3 device running at USB 2 speed on macOS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A USB 3 device can enumerate normally and still run at USB 2 speed, for example because of the cable, a hub in between, or a link that was agreed but never activated. Link Check compares the speed a device negotiated with what its socket supports, follows the hubs in between, and reads the port's error counters, such as enumeration failures, overcurrent and reconnects. It tells you when a cable or hub is holding a USB 3 device at USB 2 speed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can iUSBDebugger read a USB-C cable's E-Marker chip?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, when the cable has one. iUSBDebugger reads the cable's E-Marker (EMCA) to distinguish passive, active and optically isolated cables, and reports rated current, supported USB data rates and connector type. It also flags e-marker fields that contradict each other, and the Cable VDO Decoder (Window › Cable VDO Decoder) decodes cable VDOs pasted from an analyzer or another machine. Cables without an E-Marker chip cannot supply electronic identity data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I see why my MacBook is charging slowly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On a MacBook, the USB-C port powering it shows the charger's offer, the cable's rating, the agreed Power Delivery contract and the power actually drawn, and names what is limiting charging. iUSBDebugger also identifies chargers, docks and peripherals from their Power Delivery identity and lists the advertised voltage and current pairs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does iUSBDebugger change or take control of connected devices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Everything is read from the native macOS IOKit registry, and the Mac App Store build is strictly read-only: it inspects and displays topology and port status, and never changes device state. It is 100% local, with no account and no cloud."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it check whether Xcode, Finder or adb can reach my phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. For a selected iPhone or Android phone, Debug Readiness checks whether Xcode, Finder or adb can reach it over USB right now, covering the debug channel (usbmux or ADB), link speed and hub path, and offers copy-ready diagnostic commands. The check never opens or seizes the device. iUSBDebugger also recognises boot ROM, recovery and DFU modes, J-Link, ST-LINK and CMSIS-DAP probes, serial console adapters and Linux USB gadgets."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I read the macOS USB system log for one device?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Select a controller, hub or device to read the macOS system log for just that selection, matched by USB location ID. macOS does not allow App Store apps to read the system log directly, so the app shows you the one command that exports it and opens the file you save. Nothing is uploaded, and it can read no file other than the one you choose."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is iUSBDebugger different from System Information?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The USB device list overlaps with System Information, and that list is the entry point. iUSBDebugger adds live hotplug updates, USB-C cable E-Marker and Power Delivery charger identity, USB-C port negotiation state, Link Check, Apple DFU and Recovery modes, Android recognition, Debug Readiness for Xcode and adb, hub port status and a per-device system log view."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Macs does iUSBDebugger support, and how much does it cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iUSBDebugger requires macOS 14.0 or later and is a one-time purchase: £7.99 on the UK Mac App Store and $7.99 on the US Mac App Store, with no subscription. The interface is available in English and Simplified Chinese."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
   <div class="wrap">
     <div class="nav">
       <div class="brand">iUSBDebugger</div>
       <div class="nav-links">
+        <a href="#video">Video</a>
+        <a href="#faq">FAQ</a>
         <a href="./support/">Support</a>
         <a href="./privacy/">Privacy</a>
       </div>
@@ -253,6 +431,7 @@
           USB Power Delivery, Apple mobile device connectivity, and Thunderbolt / USB4 topology.
         </p>
         <div class="cta-row">
+          <a class="btn btn-primary btn-store" href="https://apps.apple.com/app/iusbdebugger/id6761826420">Mac App Store</a>
           <a class="btn btn-primary" href="./support/">Open Support</a>
           <a class="btn btn-secondary" href="./privacy/">View Privacy</a>
         </div>
@@ -313,6 +492,55 @@
         <li>Inspect Thunderbolt / USB4 external topology and negotiated link behavior.</li>
         <li>Review host controller ancestry and routing details during hardware debugging.</li>
       </ul>
+    </section>
+
+    <section class="panel section video-section" id="video" aria-labelledby="video-title">
+      <div class="video-layout">
+        <div>
+          <h2 id="video-title">Watch: USB 3 device stuck at USB 2?</h2>
+          <p>See how iUSBDebugger inspects link speed, USB-C E-Marker cable identity, USB Power Delivery and the native macOS IOKit registry, strictly read-only.</p>
+          <p class="video-link" style="text-align:left;"><a href="https://youtube.com/shorts/eq8mfkUXLEM" rel="noopener">Watch on YouTube</a></p>
+        </div>
+        <div class="video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/eq8mfkUXLEM" title="USB 3 Device Stuck at USB 2? Inspect E-Marker, USB PD &amp; IOKit on macOS | iUSBDebugger #shorts" loading="lazy" width="315" height="560" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel section faq" id="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Frequently asked questions</h2>
+    <details class="faq-item" open>
+      <summary><h3>Why is my USB 3 device running at USB 2 speed on macOS?</h3></summary>
+      <p>A USB 3 device can enumerate normally and still run at USB 2 speed, for example because of the cable, a hub in between, or a link that was agreed but never activated. Link Check compares the speed a device negotiated with what its socket supports, follows the hubs in between, and reads the port&#x27;s error counters, such as enumeration failures, overcurrent and reconnects. It tells you when a cable or hub is holding a USB 3 device at USB 2 speed.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3>Can iUSBDebugger read a USB-C cable&#x27;s E-Marker chip?</h3></summary>
+      <p>Yes, when the cable has one. iUSBDebugger reads the cable&#x27;s E-Marker (EMCA) to distinguish passive, active and optically isolated cables, and reports rated current, supported USB data rates and connector type. It also flags e-marker fields that contradict each other, and the Cable VDO Decoder (Window › Cable VDO Decoder) decodes cable VDOs pasted from an analyzer or another machine. Cables without an E-Marker chip cannot supply electronic identity data.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3>How can I see why my MacBook is charging slowly?</h3></summary>
+      <p>On a MacBook, the USB-C port powering it shows the charger&#x27;s offer, the cable&#x27;s rating, the agreed Power Delivery contract and the power actually drawn, and names what is limiting charging. iUSBDebugger also identifies chargers, docks and peripherals from their Power Delivery identity and lists the advertised voltage and current pairs.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3>Does iUSBDebugger change or take control of connected devices?</h3></summary>
+      <p>No. Everything is read from the native macOS IOKit registry, and the Mac App Store build is strictly read-only: it inspects and displays topology and port status, and never changes device state. It is 100% local, with no account and no cloud.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3>Can it check whether Xcode, Finder or adb can reach my phone?</h3></summary>
+      <p>Yes. For a selected iPhone or Android phone, Debug Readiness checks whether Xcode, Finder or adb can reach it over USB right now, covering the debug channel (usbmux or ADB), link speed and hub path, and offers copy-ready diagnostic commands. The check never opens or seizes the device. iUSBDebugger also recognises boot ROM, recovery and DFU modes, J-Link, ST-LINK and CMSIS-DAP probes, serial console adapters and Linux USB gadgets.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3>How do I read the macOS USB system log for one device?</h3></summary>
+      <p>Select a controller, hub or device to read the macOS system log for just that selection, matched by USB location ID. macOS does not allow App Store apps to read the system log directly, so the app shows you the one command that exports it and opens the file you save. Nothing is uploaded, and it can read no file other than the one you choose.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3>How is iUSBDebugger different from System Information?</h3></summary>
+      <p>The USB device list overlaps with System Information, and that list is the entry point. iUSBDebugger adds live hotplug updates, USB-C cable E-Marker and Power Delivery charger identity, USB-C port negotiation state, Link Check, Apple DFU and Recovery modes, Android recognition, Debug Readiness for Xcode and adb, hub port status and a per-device system log view.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3>Which Macs does iUSBDebugger support, and how much does it cost?</h3></summary>
+      <p>iUSBDebugger requires macOS 14.0 or later and is a one-time purchase: £7.99 on the UK Mac App Store and $7.99 on the US Mac App Store, with no subscription. The interface is available in English and Simplified Chinese.</p>
+    </details>
     </section>
 
     <div class="footer">
